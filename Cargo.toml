@@ -1,0 +1,14 @@
+[package]
+name = "gdriver"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["gdriver-common", "gdriver-backend", "gdriver-client"]
+
+[workspace.dependencies]
+gdriver-common = { path = "gdriver-common" }
+
+zmq = "0.10.0"
+serde = "1.0.228"
+tracing = "0.1.44"

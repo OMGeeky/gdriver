@@ -1,0 +1,10 @@
+[package]
+name = "gdriver-client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zmq = { workspace = true }
+gdriver-common = { workspace = true }
+fuser = "0.17.0"
+tracing = { workspace = true }
