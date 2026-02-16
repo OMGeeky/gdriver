@@ -1,4 +1,4 @@
-use gdriver_common::ZmqConnectionSettings;
+use gdriver_common::settings::ZmqConnectionSettings;
 fn main() {
     println!("Hello, world sender!");
     sender().unwrap();

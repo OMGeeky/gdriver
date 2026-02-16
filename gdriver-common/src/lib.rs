@@ -1,11 +1,6 @@
-use serde::{Deserialize, Serialize};
+pub use inode::INode;
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct ZmqConnectionSettings {
-    pub port: u16,
-}
-impl Default for ZmqConnectionSettings {
-    fn default() -> Self {
-        Self { port: 5555 }
-    }
-}
+mod inode;
+pub mod prelude;
+pub mod requests;
+pub mod settings;
